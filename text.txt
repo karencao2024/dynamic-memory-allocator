@@ -1,0 +1,13 @@
+Using default tracefiles in ./traces/
+Measuring performance with a cycle counter.
+Processor clock rate ~= 2000.0 MHz
+
+Testing mm malloc
+Reading tracefile: corners.rep
+Checking mm_malloc for correctness, efficiency, and performance.
+Reading tracefile: short2.rep
+Checking mm_malloc for correctness, efficiency, and performance.
+Reading tracefile: malloc.rep
+Checking mm_malloc for correctness, efficiency, and performance.
+Reading tracefile: coalescing-bal.rep
+Checking mm_malloc for correctness, 
